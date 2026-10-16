@@ -44,58 +44,62 @@ class _PedidosWidgetState extends State<PedidosWidget> {
       child: Scaffold(
         key: scaffoldKey,
         backgroundColor: FlutterFlowTheme.of(context).primaryBackground,
-        body: Column(
-          mainAxisSize: MainAxisSize.max,
-          mainAxisAlignment: (FFMainAxisAlignment.spaceBetween).flutterValue,
-          crossAxisAlignment: (FFCrossAxisAlignment.center).flutterValue,
-          textBaseline: TextBaseline.alphabetic,
-          children: [
-            Flexible(
-              child: Stack(
-                children: [
-                  Align(
-                    alignment: AlignmentDirectional(0.0, 0.0),
-                    child: ClipRRect(
-                      borderRadius: BorderRadius.circular(8.0),
-                      child: Image.asset(
-                        'assets/images/lblBannerAdmin.png',
-                        width: 413.32,
-                        height: 200.0,
-                        fit: BoxFit.cover,
+        body: Align(
+          alignment: AlignmentDirectional(0.0, -1.0),
+          child: Column(
+            mainAxisSize: MainAxisSize.max,
+            mainAxisAlignment: (FFMainAxisAlignment.start).flutterValue,
+            crossAxisAlignment: (FFCrossAxisAlignment.center).flutterValue,
+            textBaseline: TextBaseline.alphabetic,
+            children: [
+              Flexible(
+                child: Stack(
+                  children: [
+                    Align(
+                      alignment: AlignmentDirectional(0.0, -1.0),
+                      child: ClipRRect(
+                        borderRadius: BorderRadius.circular(8.0),
+                        child: Image.asset(
+                          'assets/images/lblBannerAdmin.png',
+                          width: 413.32,
+                          height: 200.0,
+                          fit: BoxFit.cover,
+                        ),
                       ),
                     ),
-                  ),
-                  Align(
-                    alignment: AlignmentDirectional(0.0, 0.0),
-                    child: Text(
-                      'Menú',
-                      textAlign: TextAlign.center,
-                      style: FlutterFlowTheme.of(context).bodyMedium.override(
-                        font: GoogleFonts.sourceSerif4(
+                    Align(
+                      alignment: AlignmentDirectional(0.0, -1.0),
+                      child: Text(
+                        'Menú',
+                        textAlign: TextAlign.center,
+                        style: FlutterFlowTheme.of(context).bodyMedium.override(
+                          font: GoogleFonts.sourceSerif4(
+                            fontWeight: FontWeight.w300,
+                            fontStyle: FlutterFlowTheme.of(context)
+                                .bodyMedium
+                                .fontStyle,
+                          ),
+                          color: Colors.white,
+                          fontSize: 48.0,
+                          letterSpacing: 7.0,
                           fontWeight: FontWeight.w300,
                           fontStyle:
                               FlutterFlowTheme.of(context).bodyMedium.fontStyle,
+                          shadows: [
+                            Shadow(
+                              color: Colors.black,
+                              offset: Offset(10.0, 2.0),
+                              blurRadius: 2.0,
+                            )
+                          ],
                         ),
-                        color: Colors.white,
-                        fontSize: 48.0,
-                        letterSpacing: 7.0,
-                        fontWeight: FontWeight.w300,
-                        fontStyle:
-                            FlutterFlowTheme.of(context).bodyMedium.fontStyle,
-                        shadows: [
-                          Shadow(
-                            color: Colors.black,
-                            offset: Offset(10.0, 2.0),
-                            blurRadius: 2.0,
-                          )
-                        ],
                       ),
                     ),
-                  ),
-                ],
+                  ],
+                ),
               ),
-            ),
-          ],
+            ],
+          ),
         ),
       ),
     );
