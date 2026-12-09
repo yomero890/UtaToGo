@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "542487432215",
+    "project_id": "campus-eats-v8g0u4",
+    "storage_bucket": "campus-eats-v8g0u4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:542487432215:android:76efdc08a5b64212d96052",
+        "android_client_info": {
+          "package_name": "com.mycompany.utatogo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPWwkY2bwq6ggz-wcDWyspR0-9V-OEMbE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

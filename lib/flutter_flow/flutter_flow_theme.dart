@@ -56,40 +56,6 @@ abstract class FlutterFlowTheme {
   late Color error;
   late Color info;
 
-  late Color onPrimary;
-  late Color primaryContainer;
-  late Color onPrimaryContainer;
-  late Color onSecondary;
-  late Color secondaryContainer;
-  late Color onSecondaryContainer;
-  late Color onAccent;
-  late Color accentContainer;
-  late Color onAccentContainer;
-  late Color onBackground;
-  late Color onSurface;
-  late Color surfaceVariant;
-  late Color onSurfaceVariant;
-  late Color onSuccess;
-  late Color onWarning;
-  late Color onError;
-  late Color onInfo;
-  late Color transparent;
-  late Color fullContrast;
-  late Color secondary10;
-  late Color secondary30;
-  late Color primary13;
-  late Color primary10;
-  late Color primary30;
-  late Color secondary15;
-  late Color secondary20;
-  late Color primary8;
-  late Color onPrimary80;
-  late Color primary27;
-  late Color primary15;
-  late Color onAccent40;
-
-  FFDesignTokens get designToken => FFDesignTokens(this);
-
   @Deprecated('Use displaySmallFamily instead')
   String get title1Family => displaySmallFamily;
   @Deprecated('Use displaySmall instead')
@@ -176,54 +142,22 @@ class LightModeTheme extends FlutterFlowTheme {
   @Deprecated('Use tertiary instead')
   Color get tertiaryColor => tertiary;
 
-  late Color primary = const Color(0xFF0066FF);
-  late Color secondary = const Color(0xFFFF2D87);
-  late Color tertiary = const Color(0xFFFFE500);
-  late Color alternate = const Color(0xFFEFF2F5);
-  late Color primaryText = const Color(0xFF0A0A0F);
-  late Color secondaryText = const Color(0xFF5E6278);
-  late Color primaryBackground = const Color(0xFFFFFFFF);
+  late Color primary = const Color(0xFF6F61EF);
+  late Color secondary = const Color(0xFF39D2C0);
+  late Color tertiary = const Color(0xFFEE8B60);
+  late Color alternate = const Color(0xFFE5E7EB);
+  late Color primaryText = const Color(0xFF15161E);
+  late Color secondaryText = const Color(0xFF606A85);
+  late Color primaryBackground = const Color(0xFFF1F4F8);
   late Color secondaryBackground = const Color(0xFFFFFFFF);
-  late Color accent1 = const Color(0x4C4B39EF);
-  late Color accent2 = const Color(0x4D39D2C0);
-  late Color accent3 = const Color(0xFFA1A5B7);
-  late Color accent4 = const Color(0xCCFFFFFF);
-  late Color success = const Color(0xFF00E676);
-  late Color warning = const Color(0xFFFFB800);
-  late Color error = const Color(0xFFFF4B55);
-  late Color info = const Color(0xFF0066FF);
-
-  late Color onPrimary = const Color(0xFFFFFFFF);
-  late Color primaryContainer = const Color(0x1A0066FF);
-  late Color onPrimaryContainer = const Color(0xFF0A0A0F);
-  late Color onSecondary = const Color(0xFFFFFFFF);
-  late Color secondaryContainer = const Color(0x1AFF2D87);
-  late Color onSecondaryContainer = const Color(0xFF0A0A0F);
-  late Color onAccent = const Color(0xFF000000);
-  late Color accentContainer = const Color(0x1AFFE500);
-  late Color onAccentContainer = const Color(0xFF0A0A0F);
-  late Color onBackground = const Color(0xFF0A0A0F);
-  late Color onSurface = const Color(0xFF0A0A0F);
-  late Color surfaceVariant = const Color(0xFFEDF2FF);
-  late Color onSurfaceVariant = const Color(0xFF5E6278);
-  late Color onSuccess = const Color(0xFF000000);
-  late Color onWarning = const Color(0xFF000000);
-  late Color onError = const Color(0xFFFFFFFF);
-  late Color onInfo = const Color(0xFFFFFFFF);
-  late Color transparent = const Color(0x00000000);
-  late Color fullContrast = const Color(0xFF000000);
-  late Color secondary10 = const Color(0x1AFF2D87);
-  late Color secondary30 = const Color(0x4DFF2D87);
-  late Color primary13 = const Color(0x210066FF);
-  late Color primary10 = const Color(0x1A0066FF);
-  late Color primary30 = const Color(0x4D0066FF);
-  late Color secondary15 = const Color(0x26FF2D87);
-  late Color secondary20 = const Color(0x33FF2D87);
-  late Color primary8 = const Color(0x140066FF);
-  late Color onPrimary80 = const Color(0xCCFFFFFF);
-  late Color primary27 = const Color(0x450066FF);
-  late Color primary15 = const Color(0x260066FF);
-  late Color onAccent40 = const Color(0x66000000);
+  late Color accent1 = const Color(0x4D9489F5);
+  late Color accent2 = const Color(0x4C39D2C0);
+  late Color accent3 = const Color(0x4CEE8B60);
+  late Color accent4 = const Color(0x9AFFFFFF);
+  late Color success = const Color(0xFF048178);
+  late Color warning = const Color(0xFFFCDC0C);
+  late Color error = const Color(0xFFFF5963);
+  late Color info = const Color(0xFFFFFFFF);
 }
 
 abstract class Typography {
@@ -279,125 +213,109 @@ class ThemeTypography extends Typography {
 
   final FlutterFlowTheme theme;
 
-  String get displayLargeFamily => 'Poppins';
+  String get displayLargeFamily => 'Outfit';
   bool get displayLargeIsCustom => false;
-  TextStyle get displayLarge => GoogleFonts.poppins(
+  TextStyle get displayLarge => GoogleFonts.outfit(
         color: theme.primaryText,
-        fontWeight: FontWeight.w800,
-        fontSize: 58.0,
-        height: 1.1,
+        fontWeight: FontWeight.normal,
+        fontSize: 57.0,
       );
-  String get displayMediumFamily => 'Poppins';
+  String get displayMediumFamily => 'Outfit';
   bool get displayMediumIsCustom => false;
-  TextStyle get displayMedium => GoogleFonts.poppins(
+  TextStyle get displayMedium => GoogleFonts.outfit(
         color: theme.primaryText,
-        fontWeight: FontWeight.w800,
-        fontSize: 46.0,
-        height: 1.1,
+        fontWeight: FontWeight.normal,
+        fontSize: 45.0,
       );
-  String get displaySmallFamily => 'Poppins';
+  String get displaySmallFamily => 'Outfit';
   bool get displaySmallIsCustom => false;
-  TextStyle get displaySmall => GoogleFonts.poppins(
+  TextStyle get displaySmall => GoogleFonts.outfit(
         color: theme.primaryText,
-        fontWeight: FontWeight.w800,
-        fontSize: 38.0,
-        height: 1.1,
+        fontWeight: FontWeight.w600,
+        fontSize: 36.0,
       );
-  String get headlineLargeFamily => 'Poppins';
+  String get headlineLargeFamily => 'Outfit';
   bool get headlineLargeIsCustom => false;
-  TextStyle get headlineLarge => GoogleFonts.poppins(
+  TextStyle get headlineLarge => GoogleFonts.outfit(
         color: theme.primaryText,
-        fontWeight: FontWeight.bold,
-        fontSize: 34.0,
-        height: 1.2,
+        fontWeight: FontWeight.normal,
+        fontSize: 32.0,
       );
-  String get headlineMediumFamily => 'Poppins';
+  String get headlineMediumFamily => 'Outfit';
   bool get headlineMediumIsCustom => false;
-  TextStyle get headlineMedium => GoogleFonts.poppins(
+  TextStyle get headlineMedium => GoogleFonts.outfit(
         color: theme.primaryText,
-        fontWeight: FontWeight.bold,
-        fontSize: 28.0,
-        height: 1.2,
-      );
-  String get headlineSmallFamily => 'Poppins';
-  bool get headlineSmallIsCustom => false;
-  TextStyle get headlineSmall => GoogleFonts.poppins(
-        color: theme.primaryText,
-        fontWeight: FontWeight.bold,
+        fontWeight: FontWeight.w500,
         fontSize: 24.0,
-        height: 1.2,
       );
-  String get titleLargeFamily => 'Urbanist';
-  bool get titleLargeIsCustom => false;
-  TextStyle get titleLarge => GoogleFonts.urbanist(
+  String get headlineSmallFamily => 'Outfit';
+  bool get headlineSmallIsCustom => false;
+  TextStyle get headlineSmall => GoogleFonts.outfit(
         color: theme.primaryText,
         fontWeight: FontWeight.bold,
         fontSize: 22.0,
-        height: 1.3,
       );
-  String get titleMediumFamily => 'Urbanist';
+  String get titleLargeFamily => 'Outfit';
+  bool get titleLargeIsCustom => false;
+  TextStyle get titleLarge => GoogleFonts.outfit(
+        color: theme.primaryText,
+        fontWeight: FontWeight.w500,
+        fontSize: 22.0,
+      );
+  String get titleMediumFamily => 'Plus Jakarta Sans';
   bool get titleMediumIsCustom => false;
-  TextStyle get titleMedium => GoogleFonts.urbanist(
-        color: theme.primaryText,
-        fontWeight: FontWeight.bold,
-        fontSize: 17.0,
-        height: 1.3,
+  TextStyle get titleMedium => GoogleFonts.plusJakartaSans(
+        color: theme.info,
+        fontWeight: FontWeight.w500,
+        fontSize: 18.0,
       );
-  String get titleSmallFamily => 'Urbanist';
+  String get titleSmallFamily => 'Plus Jakarta Sans';
   bool get titleSmallIsCustom => false;
-  TextStyle get titleSmall => GoogleFonts.urbanist(
-        color: theme.primaryText,
-        fontWeight: FontWeight.bold,
-        fontSize: 14.0,
-        height: 1.3,
-      );
-  String get labelLargeFamily => 'Poppins';
-  bool get labelLargeIsCustom => false;
-  TextStyle get labelLarge => GoogleFonts.poppins(
-        color: theme.secondaryText,
-        fontWeight: FontWeight.w600,
-        fontSize: 14.0,
-        height: 1.2,
-      );
-  String get labelMediumFamily => 'Poppins';
-  bool get labelMediumIsCustom => false;
-  TextStyle get labelMedium => GoogleFonts.poppins(
-        color: theme.secondaryText,
-        fontWeight: FontWeight.w600,
-        fontSize: 12.0,
-        height: 1.2,
-      );
-  String get labelSmallFamily => 'Poppins';
-  bool get labelSmallIsCustom => false;
-  TextStyle get labelSmall => GoogleFonts.poppins(
-        color: theme.secondaryText,
-        fontWeight: FontWeight.w600,
-        fontSize: 10.0,
-        height: 1.2,
-      );
-  String get bodyLargeFamily => 'Urbanist';
-  bool get bodyLargeIsCustom => false;
-  TextStyle get bodyLarge => GoogleFonts.urbanist(
-        color: theme.primaryText,
+  TextStyle get titleSmall => GoogleFonts.plusJakartaSans(
+        color: theme.info,
         fontWeight: FontWeight.w500,
         fontSize: 16.0,
-        height: 1.5,
       );
-  String get bodyMediumFamily => 'Urbanist';
-  bool get bodyMediumIsCustom => false;
-  TextStyle get bodyMedium => GoogleFonts.urbanist(
-        color: theme.primaryText,
+  String get labelLargeFamily => 'Outfit';
+  bool get labelLargeIsCustom => false;
+  TextStyle get labelLarge => GoogleFonts.outfit(
+        color: theme.secondaryText,
+        fontWeight: FontWeight.w500,
+        fontSize: 16.0,
+      );
+  String get labelMediumFamily => 'Outfit';
+  bool get labelMediumIsCustom => false;
+  TextStyle get labelMedium => GoogleFonts.outfit(
+        color: theme.secondaryText,
         fontWeight: FontWeight.w500,
         fontSize: 14.0,
-        height: 1.5,
       );
-  String get bodySmallFamily => 'Urbanist';
-  bool get bodySmallIsCustom => false;
-  TextStyle get bodySmall => GoogleFonts.urbanist(
-        color: theme.primaryText,
+  String get labelSmallFamily => 'Outfit';
+  bool get labelSmallIsCustom => false;
+  TextStyle get labelSmall => GoogleFonts.outfit(
+        color: theme.secondaryText,
         fontWeight: FontWeight.w500,
         fontSize: 12.0,
-        height: 1.4,
+      );
+  String get bodyLargeFamily => 'Plus Jakarta Sans';
+  bool get bodyLargeIsCustom => false;
+  TextStyle get bodyLarge => GoogleFonts.plusJakartaSans(
+        color: theme.primaryText,
+        fontSize: 16.0,
+      );
+  String get bodyMediumFamily => 'Plus Jakarta Sans';
+  bool get bodyMediumIsCustom => false;
+  TextStyle get bodyMedium => GoogleFonts.plusJakartaSans(
+        color: theme.primaryText,
+        fontWeight: FontWeight.normal,
+        fontSize: 14.0,
+      );
+  String get bodySmallFamily => 'Plus Jakarta Sans';
+  bool get bodySmallIsCustom => false;
+  TextStyle get bodySmall => GoogleFonts.plusJakartaSans(
+        color: theme.primaryText,
+        fontWeight: FontWeight.normal,
+        fontSize: 12.0,
       );
 }
 
@@ -409,126 +327,22 @@ class DarkModeTheme extends FlutterFlowTheme {
   @Deprecated('Use tertiary instead')
   Color get tertiaryColor => tertiary;
 
-  late Color primary = const Color(0xFF0066FF);
-  late Color secondary = const Color(0xFFFF2D87);
-  late Color tertiary = const Color(0xFFFFE500);
-  late Color alternate = const Color(0xFF2B2B40);
+  late Color primary = const Color(0xFF6F61EF);
+  late Color secondary = const Color(0xFF39D2C0);
+  late Color tertiary = const Color(0xFFEE8B60);
+  late Color alternate = const Color(0xFF313442);
   late Color primaryText = const Color(0xFFFFFFFF);
-  late Color secondaryText = const Color(0xFFA1A5B7);
-  late Color primaryBackground = const Color(0xFF0A0A0F);
-  late Color secondaryBackground = const Color(0xFF1E1E2D);
-  late Color accent1 = const Color(0x4C4B39EF);
-  late Color accent2 = const Color(0x4D39D2C0);
-  late Color accent3 = const Color(0xFF565674);
-  late Color accent4 = const Color(0xB2262D34);
-  late Color success = const Color(0xFF00E676);
-  late Color warning = const Color(0xFFFFB800);
-  late Color error = const Color(0xFFFF4B55);
-  late Color info = const Color(0xFF0066FF);
-
-  late Color onPrimary = const Color(0xFFFFFFFF);
-  late Color primaryContainer = const Color(0x240066FF);
-  late Color onPrimaryContainer = const Color(0xFFFFFFFF);
-  late Color onSecondary = const Color(0xFFFFFFFF);
-  late Color secondaryContainer = const Color(0x24FF2D87);
-  late Color onSecondaryContainer = const Color(0xFFFFFFFF);
-  late Color onAccent = const Color(0xFF000000);
-  late Color accentContainer = const Color(0x24FFE500);
-  late Color onAccentContainer = const Color(0xFFFFFFFF);
-  late Color onBackground = const Color(0xFFFFFFFF);
-  late Color onSurface = const Color(0xFFFFFFFF);
-  late Color surfaceVariant = const Color(0xFF2B2B40);
-  late Color onSurfaceVariant = const Color(0xFFA1A5B7);
-  late Color onSuccess = const Color(0xFF000000);
-  late Color onWarning = const Color(0xFF000000);
-  late Color onError = const Color(0xFFFFFFFF);
-  late Color onInfo = const Color(0xFFFFFFFF);
-  late Color transparent = const Color(0x00000000);
-  late Color fullContrast = const Color(0xFFFFFFFF);
-  late Color secondary10 = const Color(0x1AFF2D87);
-  late Color secondary30 = const Color(0x4DFF2D87);
-  late Color primary13 = const Color(0x210066FF);
-  late Color primary10 = const Color(0x1A0066FF);
-  late Color primary30 = const Color(0x4D0066FF);
-  late Color secondary15 = const Color(0x26FF2D87);
-  late Color secondary20 = const Color(0x33FF2D87);
-  late Color primary8 = const Color(0x140066FF);
-  late Color onPrimary80 = const Color(0xCCFFFFFF);
-  late Color primary27 = const Color(0x450066FF);
-  late Color primary15 = const Color(0x260066FF);
-  late Color onAccent40 = const Color(0x66000000);
-}
-
-class FFDesignTokens {
-  const FFDesignTokens(this.theme);
-  final FlutterFlowTheme theme;
-  FFSpacing get spacing => const FFSpacing();
-  FFRadius get radius => const FFRadius();
-  FFShadows get shadow => FFShadows(theme);
-}
-
-class FFSpacing {
-  const FFSpacing();
-  double get none => 0.0;
-  double get xs => 4.0;
-  double get sm => 8.0;
-  double get md => 16.0;
-  double get lg => 24.0;
-  double get xl => 32.0;
-  double get xxl => 48.0;
-  double get xxxl => 64.0;
-}
-
-class FFRadius {
-  const FFRadius();
-  double get none => 0.0;
-  double get xs => 4.0;
-  double get sm => 8.0;
-  double get md => 12.0;
-  double get lg => 24.0;
-  double get xl => 32.0;
-  double get xxl => 40.0;
-  double get full => 9999.0;
-}
-
-class FFShadows {
-  const FFShadows(this.theme);
-  final FlutterFlowTheme theme;
-  BoxShadow get none => const BoxShadow(
-      blurRadius: 0.0,
-      color: const Color(0x00000000),
-      offset: const Offset(0.0, 0.0),
-      spreadRadius: 0.0);
-  BoxShadow get xs => const BoxShadow(
-      blurRadius: 4.0,
-      color: const Color(0x200066FF),
-      offset: const Offset(0.0, 2.0),
-      spreadRadius: 0.0);
-  BoxShadow get sm => const BoxShadow(
-      blurRadius: 8.0,
-      color: const Color(0x260066FF),
-      offset: const Offset(0.0, 4.0),
-      spreadRadius: 0.0);
-  BoxShadow get md => const BoxShadow(
-      blurRadius: 16.0,
-      color: const Color(0x330066FF),
-      offset: const Offset(0.0, 8.0),
-      spreadRadius: -2.0);
-  BoxShadow get lg => const BoxShadow(
-      blurRadius: 24.0,
-      color: const Color(0x33FF2D87),
-      offset: const Offset(0.0, 12.0),
-      spreadRadius: -4.0);
-  BoxShadow get xl => const BoxShadow(
-      blurRadius: 40.0,
-      color: const Color(0x40FF2D87),
-      offset: const Offset(0.0, 20.0),
-      spreadRadius: -8.0);
-  BoxShadow get xxl => const BoxShadow(
-      blurRadius: 64.0,
-      color: const Color(0x4D000000),
-      offset: const Offset(0.0, 32.0),
-      spreadRadius: -12.0);
+  late Color secondaryText = const Color(0xFFA9ADC6);
+  late Color primaryBackground = const Color(0xFF15161E);
+  late Color secondaryBackground = const Color(0xFF1B1D27);
+  late Color accent1 = const Color(0x4D9489F5);
+  late Color accent2 = const Color(0x4C39D2C0);
+  late Color accent3 = const Color(0x4CEE8B60);
+  late Color accent4 = const Color(0x981D2428);
+  late Color success = const Color(0xFF048178);
+  late Color warning = const Color(0xFFFCDC0C);
+  late Color error = const Color(0xFFFF5963);
+  late Color info = const Color(0xFFFFFFFF);
 }
 
 extension TextStyleHelper on TextStyle {

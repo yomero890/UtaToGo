@@ -1,8 +1,9 @@
 import '/flutter_flow/flutter_flow_util.dart';
-import 'menuu_widget.dart' show MenuuWidget;
+import '/index.dart';
+import 'checkout_widget.dart' show CheckoutWidget;
 import 'package:flutter/material.dart';
 
-class MenuuModel extends FlutterFlowModel<MenuuWidget> {
+class CheckoutModel extends FlutterFlowModel<CheckoutWidget> {
   @override
   void initState(BuildContext context) {}
 

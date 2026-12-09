@@ -75,7 +75,7 @@ class _NavBarWidgetState extends State<NavBarWidget> {
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
                   Icon(
-                    Icons.home,
+                    Icons.food_bank,
                     color: widget.selectedIndex == 0
                         ? FlutterFlowTheme.of(context).primary
                         : FlutterFlowTheme.of(context).secondaryText,
@@ -136,59 +136,6 @@ class _NavBarWidgetState extends State<NavBarWidget> {
                   ),
                   Text(
                     'Pedidos',
-                    style: FlutterFlowTheme.of(context).labelSmall.override(
-                          font: GoogleFonts.sourceSerif4(
-                            fontWeight: FlutterFlowTheme.of(context)
-                                .labelSmall
-                                .fontWeight,
-                            fontStyle: FlutterFlowTheme.of(context)
-                                .labelSmall
-                                .fontStyle,
-                          ),
-                          color: widget.selectedIndex == 1
-                              ? FlutterFlowTheme.of(context).primary
-                              : FlutterFlowTheme.of(context).secondaryText,
-                          fontSize: 15.0,
-                          letterSpacing: 7.0,
-                          fontWeight: FlutterFlowTheme.of(context)
-                              .labelSmall
-                              .fontWeight,
-                          fontStyle:
-                              FlutterFlowTheme.of(context).labelSmall.fontStyle,
-                        ),
-                  ),
-                ],
-              ),
-            ),
-          ),
-          Padding(
-            padding: EdgeInsetsDirectional.fromSTEB(12.0, 8.0, 12.0, 8.0),
-            child: InkWell(
-              splashColor: Colors.transparent,
-              focusColor: Colors.transparent,
-              hoverColor: Colors.transparent,
-              highlightColor: Colors.transparent,
-              onTap: () async {
-                await widget.onItemTapped?.call(
-                  1,
-                );
-              },
-              child: Column(
-                mainAxisSize: MainAxisSize.min,
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: [
-                  Align(
-                    alignment: AlignmentDirectional(0.0, 1.0),
-                    child: Icon(
-                      Icons.attach_money,
-                      color: widget.selectedIndex == 1
-                          ? FlutterFlowTheme.of(context).primary
-                          : FlutterFlowTheme.of(context).secondaryText,
-                      size: 24.0,
-                    ),
-                  ),
-                  Text(
-                    'Pagos',
                     style: FlutterFlowTheme.of(context).labelSmall.override(
                           font: GoogleFonts.sourceSerif4(
                             fontWeight: FlutterFlowTheme.of(context)
